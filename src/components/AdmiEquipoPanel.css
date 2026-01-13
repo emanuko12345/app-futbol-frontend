@@ -1,0 +1,218 @@
+/* === CONTENEDOR PRINCIPAL === */
+.admiequipo-panel {
+  background-color: #0f172a;
+  padding: 2rem;
+  border-radius: 1.2rem;
+  max-width: 1100px;
+  margin: 2rem auto;
+  color: #e2e8f0;
+  font-family: 'Inter', sans-serif;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.45);
+}
+
+/* === TÍTULO === */
+.admiequipo-panel h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  text-align: center;
+  color: #93c5fd;
+  margin-bottom: 1.5rem;
+  border-bottom: 2px solid #1e293b;
+  padding-bottom: .5rem;
+}
+
+/* === MENSAJES === */
+.success {
+  background: #14532d;
+  padding: .8rem;
+  border-radius: .6rem;
+  text-align: center;
+  color: #bbf7d0;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.error {
+  background: #7f1d1d;
+  padding: .8rem;
+  border-radius: .6rem;
+  text-align: center;
+  color: #fecaca;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+/* === INFO DEL EQUIPO (TARJETA) === */
+.info-equipo {
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  margin-bottom: 2rem;
+  border: 1px solid #334155;
+}
+
+.info-equipo h2 {
+  color: #60a5fa;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.stats div {
+  background: #0f172a;
+  padding: 1rem;
+  border-radius: .8rem;
+  flex: 1;
+  border: 1px solid #334155;
+}
+
+.stats span {
+  color: #cbd5e1;
+  font-size: .9rem;
+}
+
+.stats strong {
+  display: block;
+  margin-top: .4rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+
+/* ESTADO DE PAGO */
+.pagado {
+  color: #4ade80;
+}
+
+.pendiente {
+  color: #facc15;
+}
+
+.deuda {
+  color: #f87171;
+}
+
+/* === GESTIÓN DE JUGADORES === */
+.gestion-jugadores {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+/* === TABLA === */
+.lista-jugadores {
+  flex: 2;
+  background: #1e293b;
+  padding: 1rem;
+  border-radius: 1rem;
+  border: 1px solid #334155;
+}
+
+.lista-jugadores h2 {
+  color: #60a5fa;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+/* Tabla */
+.lista-jugadores table {
+  width: 100%;
+  border-collapse: collapse;
+  color: #e2e8f0;
+}
+
+.lista-jugadores th {
+  background: #2563eb;
+  padding: .8rem;
+  text-transform: uppercase;
+  font-size: .85rem;
+  color: white;
+  border-bottom: 2px solid #1e293b;
+}
+
+.lista-jugadores td {
+  padding: .7rem;
+  border-bottom: 1px solid #334155;
+}
+
+/* Fila sancionada */
+.sancionado {
+  background: #7f1d1d !important;
+  color: #fecaca;
+  font-weight: 600;
+}
+
+/* Hover */
+.lista-jugadores tr:hover {
+  background: #334155;
+  transition: .2s ease;
+}
+
+/* === FORMULARIO === */
+.form-jugador {
+  flex: 1;
+  background: #1e293b;
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 1px solid #334155;
+}
+
+.form-jugador h2 {
+  color: #60a5fa;
+  text-align: center;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.form-jugador form {
+  display: flex;
+  flex-direction: column;
+  gap: .8rem;
+}
+
+.form-jugador input {
+  padding: .7rem;
+  border-radius: .6rem;
+  border: 1px solid #334155;
+  background: #0f172a;
+  color: #e2e8f0;
+  font-size: .95rem;
+}
+
+.form-jugador input::placeholder {
+  color: #94a3b8;
+}
+
+.form-jugador button {
+  background: #2563eb;
+  color: white;
+  padding: .9rem;
+  border: none;
+  border-radius: .7rem;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: .5rem;
+  transition: .2s ease;
+}
+
+.form-jugador button:hover {
+  background: #1d4ed8;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 900px) {
+  .gestion-jugadores {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 600px) {
+  .stats {
+    flex-direction: column;
+  }
+}

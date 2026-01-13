@@ -1,0 +1,198 @@
+/* =============================== */
+/*        ESTILO GENERAL PANEL     */
+/* =============================== */
+
+.admin-panel {
+    padding: 20px;
+    color: #e6e6e6;
+    font-family: 'Inter', sans-serif;
+    background: #0f172a; /* azul oscuro tipo dashboard */
+    min-height: 100vh;
+}
+
+.admin-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* =============================== */
+/*              TABS               */
+/* =============================== */
+
+.tabs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.tabs button {
+    background: #1e293b;
+    color: #e2e8f0;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.tabs button:hover {
+    background: #334155;
+}
+
+.tabs .active {
+    background: #2563eb;
+    color: white;
+}
+
+/* =============================== */
+/*        TAB CONTENT WRAPPER      */
+/* =============================== */
+
+.tab-content {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 14px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.3);
+}
+
+/* =============================== */
+/*            TABLA ADMIN          */
+/* =============================== */
+
+.admin-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.admin-table thead {
+    background: #0f172a;
+}
+
+.admin-table th {
+    padding: 14px;
+    text-align: left;
+    font-size: 14px;
+    color: #93c5fd;
+    font-weight: 600;
+    letter-spacing: .5px;
+    border-bottom: 1px solid #334155;
+}
+
+.admin-table td {
+    padding: 14px;
+    border-bottom: 1px solid #334155;
+    font-size: 15px;
+    color: #e5e7eb;
+}
+
+.admin-table tr:hover {
+    background: #2c3b54;
+}
+
+/* =============================== */
+/*     ESTADO DE PAGO (TAG)        */
+/* =============================== */
+
+.pago-status {
+    padding: 5px 12px;
+    border-radius: 12px;
+    font-weight: 600;
+    font-size: 13px;
+    text-transform: capitalize;
+}
+
+.pago-status.pagado {
+    background: #16a34a33;
+    color: #22c55e;
+}
+
+.pago-status.no_pagado {
+    background: #b91c1c33;
+    color: #f87171;
+}
+
+/* =============================== */
+/*           BOTÓN PAGO            */
+/* =============================== */
+
+.pago-toggle-btn {
+    padding: 7px 14px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.pago-toggle-btn:hover {
+    background: #1d4ed8;
+}
+
+/* =============================== */
+/*        SELECTS & INPUTS         */
+/* =============================== */
+
+select, input {
+    width: 100%;
+    padding: 10px;
+    background: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    color: white;
+    margin-bottom: 10px;
+    font-size: 14px;
+    outline: none;
+}
+
+select:hover, input:hover {
+    border-color: #60a5fa;
+}
+
+.admin-form button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .25s;
+}
+
+.admin-form button:hover {
+    background: #16a34a;
+}
+
+/* =============================== */
+/*        MENSAJE DE AVISO         */
+/* =============================== */
+
+.mensaje {
+    padding: 10px 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    font-weight: 600;
+}
+
+.mensaje.error {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.mensaje.success {
+
+
+    
+    background: #dcfce7;
+    color: #15803d;
+}

@@ -1,0 +1,90 @@
+/* === Header === */
+.nav-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: #0f172a; /* 🔥 Oscuro premium */
+  color: white;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.35);
+  z-index: 10;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.nav-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 12px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.nav-logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #facc15; /* Amarillo dorado */
+  text-decoration: none;
+  text-shadow: 0 0 4px rgba(250, 204, 21, 0.3);
+}
+
+/* === Layout === */
+.main-layout {
+  min-height: 100vh;
+  background-color: #1e293b; /* 🔥 Fondo general oscuro */
+}
+
+.main-content {
+  padding-top: 80px;
+  padding-bottom: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding-left: 1rem;
+  padding-right: 1rem;
+  color: #e2e8f0; /* texto suave */
+}
+
+/* === Texto de carga === */
+.loading-text {
+  text-align: center;
+  padding: 2rem;
+  color: #cbd5e1;
+  font-size: 1.1rem;
+}
+
+/* === Página 404 === */
+.not-found {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #0f172a; /* panel oscuro */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  color: #e2e8f0;
+}
+
+.not-found h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #ef4444; /* rojo elegante */
+  text-shadow: 0 0 4px rgba(239, 68, 68, 0.5);
+}
+
+.back-home {
+  margin-top: 1.5rem;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s ease;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.3);
+}
+
+.back-home:hover {
+  background: #1d4ed8;
+  box-shadow: 0 4px 16px rgba(37, 99, 235, 0.45);
+}

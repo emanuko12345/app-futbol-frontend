@@ -1,0 +1,98 @@
+/* PANEL OSCURO GENERAL */
+.admin-panel {
+    padding: 20px;
+    color: #e6e6e6;
+    font-family: 'Inter', sans-serif;
+    background: #0f172a;
+    min-height: 100vh;
+}
+
+.admin-title {
+    font-size: 28px;
+    margin-bottom: 20px;
+    text-align: center;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* CONTENEDOR CENTRAL */
+.tab-content {
+    background: #1e293b;
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 4px 18px rgba(0,0,0,0.4);
+}
+
+/* SELECT */
+.categoria-box label {
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.categoria-box select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    background: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    color: #fff;
+}
+
+/* GRID DE PARTIDOS */
+.fixture-grid {
+    margin-top: 20px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+/* CARD DE PARTIDO */
+.fixture-card-dark {
+    background: #0f172a;
+    padding: 16px;
+    border-radius: 12px;
+    border: 1px solid #334155;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.fixture-card-dark:hover {
+    transform: translateY(-4px);
+    background: #1a2536;
+}
+
+/* TEXTO DEL PARTIDO */
+.fixture-lugar-dark {
+    color: #60a5fa;
+    font-weight: 600;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+.fixture-equipos-dark {
+    display: flex;
+    justify-content: space-between;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+.vs-text-dark {
+    color: #94a3b8;
+}
+
+.fixture-fecha-dark {
+    margin-top: 12px;
+    text-align: center;
+    color: #e5e7eb;
+    font-size: 0.95rem;
+    border-top: 1px solid #334155;
+    padding-top: 8px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .fixture-grid {
+        grid-template-columns: 1fr;
+    }
+}

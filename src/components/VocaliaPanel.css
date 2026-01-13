@@ -1,0 +1,318 @@
+/* ============================================== */
+/*               PANEL PRINCIPAL                  */
+/* ============================================== */
+.vocalia-panel {
+    padding: 20px;
+    color: #e5e7eb;
+    font-family: 'Inter', sans-serif;
+    background: #0f172a; /* fondo oscuro dashboard */
+    min-height: 100vh;
+}
+
+.vocalia-panel h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 10px;
+    text-align: center;
+    color: #ffffff;
+}
+
+.vocalia-panel p {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 20px;
+}
+
+/* ============================================== */
+/*                   LISTA PARTIDOS               */
+/* ============================================== */
+.partido-lista {
+    display: grid;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.partido-card {
+    background: #1e293b;
+    padding: 18px;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+    transition: 0.25s ease;
+    border: 1px solid #334155;
+}
+
+.partido-card:hover {
+    background: #243244;
+    transform: translateY(-2px);
+}
+
+.partido-info strong {
+    font-size: 18px;
+    color: #ffffff;
+}
+
+.partido-info small {
+    display: block;
+    color: #94a3b8;
+}
+
+/* Botón "Gestionar" */
+.partido-card button {
+    padding: 9px 16px;
+    background: #2563eb;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: .25s;
+}
+
+.partido-card button:hover {
+    background: #1d4ed8;
+}
+
+/* ============================================== */
+/*              GESTIONAR PARTIDO                 */
+/* ============================================== */
+.gestionar-partido {
+    padding: 20px;
+    color: #e2e8f0;
+}
+
+.volver-btn {
+    background: #334155;
+    padding: 10px 16px;
+    border-radius: 8px;
+    border: none;
+    color: #e2e8f0;
+    cursor: pointer;
+    margin-bottom: 20px;
+    transition: .25s;
+}
+
+.volver-btn:hover {
+    background: #475569;
+}
+
+.gestionar-partido h2 {
+    text-align: center;
+    font-size: 26px;
+    color: #ffffff;
+    margin-bottom: 25px;
+}
+
+/* ============================================== */
+/*             CONTENEDOR EQUIPOS                 */
+/* ============================================== */
+.equipos-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.equipo-col {
+    background: #1e293b;
+    padding: 18px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+
+.equipo-col h3 {
+    text-align: center;
+    color: #60a5fa;
+    margin-bottom: 15px;
+}
+
+.equipo-col ul {
+    list-style: none;
+    padding: 0;
+}
+
+.equipo-col li {
+    background: #0f172a;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #334155;
+}
+
+/* ============================================== */
+/*                  BOTONES EVENTOS               */
+/* ============================================== */
+.btn-group {
+    display: flex;
+    gap: 6px;
+}
+
+.btn-gol {
+    background: #16a34a;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.btn-gol:hover {
+    background: #15803d;
+}
+
+.btn-amarilla {
+    background: #facc15;
+    color: black;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-amarilla:hover {
+    background: #eab308;
+}
+
+.btn-roja {
+    background: #dc2626;
+    color: white;
+    padding: 6px 10px;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+}
+
+.btn-roja:hover {
+    background: #b91c1c;
+}
+
+/* ============================================== */
+/*                FINALIZAR PARTIDO               */
+/* ============================================== */
+.finalizar-form {
+    background: #1e293b;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 16px rgba(0,0,0,0.25);
+}
+
+.finalizar-form h3 {
+    color: #ffffff;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.marcador {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-bottom: 20px;
+}
+
+.marcador input {
+    width: 60px;
+    padding: 10px;
+    background: #0f172a;
+    color: #ffffff;
+    border: 1px solid #475569;
+    border-radius: 8px;
+    text-align: center;
+    font-size: 18px;
+}
+
+.marcador label {
+    color: #cbd5e1;
+    font-size: 15px;
+}
+
+/* Novedades */
+.novedades label {
+    display: block;
+    margin-bottom: 6px;
+    color: #cbd5e1;
+}
+
+.novedades textarea {
+    width: 100%;
+    background: #0f172a;
+    border: 1px solid #475569;
+    border-radius: 10px;
+    color: white;
+    padding: 12px;
+    height: 120px;
+    resize: vertical;
+    font-size: 14px;
+}
+
+/* Botón Finalizar */
+.finalizar-btn {
+    width: 100%;
+    padding: 12px;
+    background: #22c55e;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: .25s;
+}
+
+.finalizar-btn:hover {
+    background: #16a34a;
+}
+
+/* ============================================== */
+/*                 ERRORES / MENSAJES             */
+/* ============================================== */
+.error {
+    color: #f87171;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* ============================================== */
+/*                RESPONSIVE                      */
+/* ============================================== */
+@media (max-width: 768px) {
+    .equipos-container {
+        grid-template-columns: 1fr;
+    }
+
+    .partido-card {
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+}
+/* =============================== */
+/* PANEL PRINCIPAL DE VOCALÍA      */
+/* =============================== */
+
+.vocalia-panel {
+    padding: 20px;
+    color: #e6e6e6;
+    font-family: 'Inter', sans-serif;
+    background: #0f172a;
+    min-height: 100vh;
+}
+
+.vocalia-panel h1 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 25px;
+    text-align: center;
+    color: white;
+}
+
+.vocalia-panel p {
+    font-size: 16px;
+    margin-bottom: 20px;
+}

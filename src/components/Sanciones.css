@@ -1,0 +1,133 @@
+/* === CONTENEDOR PRINCIPAL (OSCURECIDO) === */
+.sanciones-container {
+  background-color: #0f172a; /* azul oscuro */
+  padding: 1.8rem;
+  border-radius: 1.2rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.45);
+  max-width: 1000px;
+  width: 90%;
+  margin: 2rem auto;
+  font-family: 'Inter', sans-serif;
+  color: #e2e8f0;
+}
+
+/* === TÍTULO === */
+.sanciones-titulo {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #93c5fd; /* azul claro */
+  border-bottom: 2px solid #1e293b;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+/* === MENSAJES === */
+.mensaje-cargando,
+.mensaje-error {
+  text-align: center;
+  font-weight: 600;
+  margin: 1rem 0;
+}
+
+.mensaje-cargando {
+  color: #cbd5e1;
+}
+
+.mensaje-error {
+  background: #7f1d1d;
+  color: #fecaca;
+  padding: .8rem;
+  border-radius: .7rem;
+}
+
+/* === TABLA WRAPPER === */
+.tabla-wrapper {
+  overflow-x: auto;
+  border-radius: 0.75rem;
+  border: 1px solid #334155;
+}
+
+/* === TABLA === */
+.tabla-sanciones {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+  background: #1e293b;
+  color: #e2e8f0;
+}
+
+/* === ENCABEZADOS === */
+.tabla-sanciones th {
+  background-color: #2563eb; /* azul más vivo */
+  text-transform: uppercase;
+  font-weight: 700;
+  color: white;
+  border-bottom: 2px solid #1e293b;
+  padding: 0.9rem 1rem;
+  font-size: 0.9rem;
+  letter-spacing: 0.4px;
+}
+
+/* === CELDAS === */
+.tabla-sanciones td {
+  border-bottom: 1px solid #334155;
+  color: #f1f5f9;
+  padding: 0.75rem 1rem;
+  font-size: 0.95rem;
+}
+
+/* === TIPO DE SANCIÓN DESTACADO === */
+.tipo-sancion {
+  color: #f87171;
+  font-weight: 700;
+}
+
+/* === FILAS HOVER (OSCURECIDO) === */
+.tabla-sanciones tr:hover {
+  background-color: #334155;
+  transition: background-color 0.25s ease;
+}
+
+/* === SIN DATOS === */
+.sin-datos {
+  color: #cbd5e1;
+  text-align: center;
+  padding: 1rem;
+}
+
+/* === RESPONSIVIDAD === */
+@media (max-width: 768px) {
+  .sanciones-container {
+    padding: 1rem;
+  }
+
+  .sanciones-titulo {
+    font-size: 1.6rem;
+  }
+
+  .tabla-sanciones th,
+  .tabla-sanciones td {
+    padding: 0.6rem;
+    font-size: 0.85rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .sanciones-titulo {
+    font-size: 1.4rem;
+  }
+
+  .tabla-wrapper {
+    border: none;
+  }
+
+  .tabla-sanciones {
+    font-size: 0.8rem;
+  }
+
+  .tabla-sanciones th,
+  .tabla-sanciones td {
+    padding: 0.45rem;
+  }
+}
